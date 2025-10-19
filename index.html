@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food & Beverage Shop | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    /* ===== فقط تعديل الهيدر ليبقى ثابت ===== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: #c33b2a;
+      padding: 10px 0;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    .container.header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    /* ===== Container padding-top عشان محتوى الصفحة مايطلعش تحت الهيدر ===== */
+    main, .container.hero-grid, .section.container.categories {
+      padding-top: 100px; /* adjust حسب ارتفاع الهيدر */
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Food<span>Shop</span></a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" title="Cart" id="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+        <button class="cta-btn" onclick="location.href='products.html'">Order Now</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Fresh & Delicious Food — Delivered Fast</h1>
+        <p>Healthy meals, tasty snacks, and refreshing beverages. Order from our curated menu and enjoy doorstep delivery.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="products.html">Shop Now</a>
+          <a class="btn btn-outline" href="about.html">Learn More</a>
+        </div>
+        <ul class="hero-features">
+          <li><i class="fas fa-shipping-fast"></i> Fast delivery</li>
+          <li><i class="fas fa-leaf"></i> Fresh ingredients</li>
+          <li><i class="fas fa-star"></i> Top-rated</li>
+        </ul>
+      </div>
+      <div class="hero-image">
+        <img src="./images/pexels-ella-olsson-572949-1640777.jpg" alt="Delicious food banner" style="width:100%; border-radius:10px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section container categories">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="categories-grid">
+      <div class="category-card"><i class="fas fa-pizza-slice"></i><h3>Pizzas</h3></div>
+      <div class="category-card"><i class="fas fa-hamburger"></i><h3>Burgers</h3></div>
+      <div class="category-card"><i class="fas fa-coffee"></i><h3>Drinks</h3></div>
+      <div class="category-card"><i class="fas fa-ice-cream"></i><h3>Desserts</h3></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col about">
+        <h3>About FoodShop</h3>
+        <p>Fresh food prepared with care. Order online and enjoy fast delivery across the city.</p>
+      </div>
+      <div class="footer-col links">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col contact">
+        <h3>Contact</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, Cairo</p>
+        <p><i class="fas fa-phone"></i> +20 111 222 333</p>
+        <p><i class="fas fa-envelope"></i> info@foodshop.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 FoodShop. All Rights Reserved.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
